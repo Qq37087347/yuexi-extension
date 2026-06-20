@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.plasmo/
+build/
+.env
+.env.local
+*.log

@@ -1,0 +1,47 @@
+{
+  "name": "yuexi",
+  "displayName": "阅析 - AI网页智能阅读助手",
+  "version": "0.1.0",
+  "description": "一键AI总结网页内容，智能阅读助手",
+  "author": "阅析",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "build:chrome": "plasmo build --target=chrome-mv3",
+    "build:firefox": "plasmo build --target=firefox-mv3",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "manifest": {
+    "default_locale": "zh_CN",
+    "permissions": [
+      "activeTab",
+      "storage",
+      "scripting"
+    ],
+    "host_permissions": [
+      "https://api.deepseek.com/*",
+      "https://*.tencentscf.com/*"
+    ],
+    "action": {
+      "default_title": "阅析 - 总结当前页面",
+      "default_popup": "popup.html"
+    },
+    "options_ui": {
+      "page": "./options.html",
+      "open_in_tab": true
+    }
+  },
+  "dependencies": {
+    "plasmo": "^0.90.5",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^6.0.3"
+  }
+}
